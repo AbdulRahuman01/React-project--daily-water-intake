@@ -1,0 +1,121 @@
+/* ====== General Layout ====== */
+.add-container {
+    max-width: 450px;
+    margin: 50px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .add-container h2 {
+    font-size: 1.6rem;
+    color: #0077b6;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+  }
+  
+  /* ====== Form Styling ====== */
+  .intake-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .intake-form input {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 2px solid #d9d9d9;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.2s ease;
+  }
+  
+  .intake-form input:focus {
+    border-color: #00b4d8;
+    box-shadow: 0 0 5px rgba(0, 180, 216, 0.4);
+  }
+  
+  .intake-form button {
+    padding: 12px;
+    background: #00b4d8;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .intake-form button:hover {
+    background: #0077b6;
+    transform: translateY(-2px);
+  }
+  
+  /* ====== Modal Styling ====== */
+  .modal {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    min-width: 260px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    animation: slideIn 0.3s ease forwards;
+    z-index: 999;
+  }
+  
+  .modal.success {
+    background-color: #4caf50;
+  }
+  
+  .modal.error {
+    background-color: #e63946;
+  }
+  
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* ====== Responsive Design ====== */
+  @media (max-width: 480px) {
+    .add-container {
+      width: 90%;
+      padding: 20px;
+    }
+  
+    .intake-form input,
+    .intake-form button {
+      font-size: 0.95rem;
+    }
+  }
+  .view-btn {
+    margin-top: 15px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 119, 182, 0.3);
+  }
+  
+  .view-btn:hover {
+    background-color: #023e8a;
+    transform: scale(1.05);
+  }

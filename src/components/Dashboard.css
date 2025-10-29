@@ -1,0 +1,129 @@
+.dashboard-container {
+    text-align: center;
+    margin-top: 100px;
+    background: #f0f8ff;
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dashboard-container h1 {
+    color: #007bff;
+  }
+  
+  .dashboard-container p {
+    margin: 10px 0 30px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .dashboard-buttons button {
+    margin: 15px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .dashboard-buttons button:hover {
+    background-color: #0056b3;
+  }
+  .logout-btn {
+    margin-top: 40px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .logout-btn:hover {
+    background-color: #b02a37;
+  }
+
+  /* Modal overlay */
+.logout-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Modal box */
+  .logout-modal {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    animation: popUp 0.3s ease-in-out;
+  }
+  
+  @keyframes popUp {
+    from {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  .logout-modal h2 {
+    margin-bottom: 15px;
+    color: #007bff;
+  }
+  
+  .logout-modal p {
+    margin-bottom: 25px;
+    color: #333;
+  }
+  
+  .modal-buttons {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .confirm-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .confirm-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  .cancel-btn {
+    background-color: #ccc;
+    color: #333;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .cancel-btn:hover {
+    background-color: #aaa;
+  }
+  
